@@ -1,0 +1,97 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ابو عمر</title>
+<meta name="claude:search" content="صفحة دارك لمحل موبايلات ابو عمر: موديلات آيفون مع زرار استفسار على واتساب، وقسم للصيانة والإكسسوارات. Dark iPhone shop landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Readex+Pro:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#000;color:#f5f5f7;font-family:'Readex Pro',system-ui,sans-serif;text-align:center}
+button,a{font:inherit;cursor:pointer;text-decoration:none;color:inherit}
+#intro{position:fixed;inset:0;z-index:20;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .8s,visibility .8s}
+#intro i{position:absolute;left:8%;right:8%;top:50%;height:1px;background:linear-gradient(90deg,transparent,#fff,transparent);box-shadow:0 0 24px 3px #4ea1ff;opacity:0}
+#intro h1{margin:0;padding:.3em;font:700 clamp(68px,22vw,160px)/1.5 'Aref Ruqaa',serif;white-space:nowrap;opacity:0;background:linear-gradient(105deg,#8e8e93 35%,#fff 50%,#8e8e93 65%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro{overflow:hidden}
+#intro.go i{animation:line 1.5s ease both}
+#intro.go h1{animation:open 1.2s .6s cubic-bezier(.7,0,.2,1) both,glint 1.6s 1.4s ease-in-out forwards,fly .9s 2.9s cubic-bezier(.7,0,.9,.4) forwards}
+#intro.done{opacity:0;visibility:hidden}
+@keyframes line{0%{opacity:1;transform:scaleX(0)}45%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1.2)}}
+@keyframes open{from{opacity:0;clip-path:inset(50% 0);transform:scale(.94)}to{opacity:1;clip-path:inset(0)}}
+@keyframes glint{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes fly{from{opacity:1}to{opacity:0;transform:scale(14)}}
+header strong,footer h2{font-family:'Aref Ruqaa',serif;font-size:26px}
+.btn{border:0;border-radius:99px;padding:13px 30px;background:#0a84ff;color:#fff;transition:.3s}
+.ghost{background:none;border:0;color:#98989d;padding:12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#000c;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;justify-content:space-between;align-items:center;padding:8px 18px}
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:64px 20px;background:radial-gradient(ellipse at 50% 110%,#1b4a8f,#071226 40%,#000 70%)}
+.hero h2{font-size:clamp(42px,12vw,86px);line-height:1.35;margin:0 0 14px;background:linear-gradient(#fff 40%,#7d8aa0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#a1a1a6;margin:0 0 32px;font-weight:300}
+.services{display:flex;justify-content:center;gap:28px;padding:22px;border-block:1px solid #1d1d1f;color:#d2d2d7;font-size:14px}
+#grid{max-width:960px;margin:auto;padding:0 14px 72px}
+.series{font-size:30px;margin:52px 0 18px}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.card{background:linear-gradient(#1c1c1e,#0e0e10);border:1px solid #2a2a2d;border-radius:24px;padding:18px 12px 12px;display:flex;flex-direction:column;gap:12px}
+.card svg,.card img{width:100%;height:180px;object-fit:contain;filter:drop-shadow(0 16px 14px #000a)}
+.card h4{font-size:14px;margin:0;font-weight:500}
+.wa{border:1px solid #30d158;color:#30d158;border-radius:99px;padding:11px 4px;font-size:12px}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:12px 16px}
+#chips button{flex:none;border:1px solid #333;background:none;border-radius:99px;padding:10px 18px}
+#chips button[aria-pressed=true]{background:#f5f5f7;color:#000}
+.sec{padding:56px 24px;border-top:1px solid #222;color:#a1a1a6;line-height:2}.sec h2{color:#f5f5f7;margin:0 0 10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+header strong{margin-inline-end:auto}header nav{display:flex;margin-inline-end:6px}header nav a{padding:12px 8px;font-size:12px;color:#d2d2d7}
+#mute{font-size:11px;padding:12px 4px}
+.hero{min-height:0;padding-bottom:0;overflow:hidden}
+#fan{display:flex;justify-content:center;direction:ltr;margin-top:48px;height:250px}
+#fan svg,#fan img{width:145px;height:290px;object-fit:contain;margin:0 -24px;filter:drop-shadow(0 20px 30px #000c)}
+#fan>:nth-child(1){transform:rotate(-10deg) translateY(34px)}#fan>:nth-child(2){position:relative;z-index:1}#fan>:nth-child(3){transform:rotate(10deg) translateY(34px)}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;max-width:960px;margin:auto;padding:12px 14px 72px}
+.tile{border-radius:28px;padding:48px 24px;background:#111113;color:#a1a1a6;line-height:1.9;display:flex;flex-direction:column;align-items:center}
+.tile h2{color:#f5f5f7;font-size:34px;margin:0 0 8px}.tile p{margin:0 0 22px}
+.tile.fix{background:radial-gradient(circle at 50% 0,#173a6b,#0b0d12 70%)}
+.btn:active,.wa:active{transform:scale(.96)}.wa{transition:.2s}.wa:hover{background:#30d158;color:#000}
+:focus-visible{outline:2px solid #4ea1ff;outline-offset:3px}
+</style></head><body>
+<div id="intro" role="img" aria-label="ابو عمر"><i></i><h1>ابو عمر</h1></div>
+<header><strong>ابو عمر</strong><nav><a href="#shop">الأجهزة</a><a href="#repair">الصيانة</a><a href="#acc">إكسسوارات</a></nav><button class="ghost" id="mute">الصوت شغال</button></header>
+<section class="hero"><h2>التقنية اللي تحبها.<br>من ابو عمر.</h2><p>آيفون، صيانة، وإكسسوارات.</p><a class="btn" href="#shop">تصفّح الأجهزة</a><div id="fan" aria-hidden="true"></div></section>
+<section id="shop"><div id="chips"></div><div id="grid"></div></section>
+<div class="bento">
+<section class="tile fix" id="repair"><h2>الصيانة</h2><p>شاشات، بطاريات، سوكت شحن،<br>كاميرا وسوفتوير.</p><a class="btn" data-msg="عايز أستفسر عن صيانة موبايلي">اسأل عن صيانة</a></section>
+<section class="tile" id="acc"><h2>الإكسسوارات</h2><p>جرابات، سكرينات حماية،<br>شواحن وسماعات.</p><a class="btn" data-msg="عايز أستفسر عن الإكسسوارات">اسأل عن إكسسوار</a></section>
+</div>
+<footer class="sec"><h2>ابو عمر</h2><p>الإسكندرية / العجمي / الهانوفيل<br>بجوار فرع فودافون، أول ش الفردي</p><p><a class="btn" style="display:inline-block" target="_blank" rel="noopener" href="https://www.tiktok.com/@.abo.omar.store">تابع التحديثات على تيك توك</a></p><span dir="ltr">01223535600</span></footer>
+<script>
+const data={XS:'XS Max',11:'11,11 Pro,11 Pro Max',12:'12,12 Pro,12 Pro Max',13:'13,13 Pro,13 Pro Max',14:'14,14 Plus,14 Pro,14 Pro Max',15:'15,15 Plus,15 Pro,15 Pro Max',16:'16,16 Plus,16 Pro,16 Pro Max',17:'17,Air,17 Pro,17 Pro Max',18:'18 Pro,18 Pro Max'};
+const colors={XS:'#d9c3a5',11:'#b9a7d9',12:'#3b6ea8',13:'#e8b7c0',14:'#7b6a95',15:'#a9c4b5',16:'#2f6f73',17:'#c96a2b',18:'#6e2438'};
+const dot=(x,y)=>`<circle cx="${x}" cy="${y}" r="8" fill="#0b0b0d" stroke="#777" stroke-width="2"/>`;
+function draw(s,m){const pro=m.includes('Pro');let c;
+if(m=='Air')c=`<rect x="14" y="12" width="72" height="28" rx="14" fill="#0003"/>${dot(28,26)}`;
+else if(pro&&s>=17)c=`<rect x="12" y="11" width="76" height="52" rx="16" fill="#0003"/>${dot(28,26)+dot(28,48)+dot(50,37)}`;
+else if(pro)c=`<rect x="14" y="13" width="48" height="48" rx="13" fill="#0004"/>${dot(27,26)+dot(27,48)+dot(48,37)}`;
+else if(s=='XS'||s>=16)c=`<rect x="16" y="14" width="22" height="46" rx="11" fill="#0005"/>${dot(27,26)+dot(27,48)}`;
+else c=`<rect x="14" y="13" width="44" height="44" rx="12" fill="#0004"/>${s>=13?dot(27,26)+dot(45,44):dot(27,26)+dot(27,44)}`;
+return `<svg viewBox="0 0 100 200" aria-hidden="true"><rect x="4" y="3" width="92" height="194" rx="19" fill="${colors[s]}" stroke="#fff5" stroke-width="2"/>${c}</svg>`}
+// الصور الحقيقية: فولدر photos، مثلاً photos/11-pro.webp
+const wa=t=>'https://wa.me/201223535600?text='+encodeURIComponent(t);
+function show(sel){grid.innerHTML=['18',17,16,15,14,13,12,11,'XS'].map(String).filter(k=>!sel||k==sel).map(k=>`<h3 class="series">iPhone ${k}</h3><div class="row">${data[k].split(',').map(m=>{const n='iPhone '+m;
+return `<article class="card"><img src="photos/${m.toLowerCase().replace(/ /g,'-')}.webp" alt="${n}" onerror="this.outerHTML=draw('${k}','${m}')"><h4 dir="ltr">${n}</h4><a class="wa" target="_blank" rel="noopener" href="${wa(`السلام عليكم، هل متوفر ${n}؟`)}">اسأل على واتساب</a></article>`}).join('')}</div>`).join('')}
+['',18,17,16,15,14,13,12,11,'XS'].forEach(s=>{const b=document.createElement('button');b.textContent=s?'iPhone '+s:'الكل';b.setAttribute('aria-pressed',!s);b.onclick=()=>{[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x==b));show(String(s))};chips.append(b)});
+show('');
+fan.innerHTML=[['16','16'],['18','18 Pro'],['17','Air']].map(([k,m],i)=>`<img src="photos/hero${i+1}.png" alt="" onerror="this.outerHTML=draw('${k}','${m}')">`).join('');
+document.querySelectorAll('[data-msg]').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+let ac,sound=true;
+function tone(f,to,t,d,v,type='sine'){const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.setValueAtTime(f,s);o.frequency.exponentialRampToValueAtTime(to,s+d);g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(v,s+.02);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d)}
+function audio(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();return true}catch(e){return false}}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function swoosh(t,d,v){const n=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),a=n.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1;
+const src=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain(),s=ac.currentTime+t;src.buffer=n;f.type='bandpass';f.Q.value=1.4;f.frequency.setValueAtTime(200,s);f.frequency.exponentialRampToValueAtTime(5000,s+d);
+g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(v,s+d*.7);g.gain.exponentialRampToValueAtTime(.001,s+d);src.connect(f).connect(g).connect(ac.destination);src.start(s)}
+let played=false;
+function sfx(){if(played||!sound||!ac||ac.state!='running')return;played=true;swoosh(0,.6,.2);tone(75,30,.6,1.6,.55);tone(150,60,.6,.9,.2,'triangle');tone(1975,1960,1.5,1.2,.04);swoosh(2.6,1,.3);tone(55,28,3.5,.8,.4)}
+function enterShop(){if(calm){intro.classList.add('done');return}
+intro.classList.add('go');if(audio()){sfx();ac.resume().then(sfx)}
+intro.addEventListener('pointerdown',()=>{if(audio())ac.resume().then(sfx)});setTimeout(()=>intro.classList.add('done'),3600)}
+document.fonts.load("700 40px 'Aref Ruqaa'",'ابو عمر').finally(enterShop);
+mute.onclick=()=>{sound=!sound;mute.textContent=sound?'الصوت شغال':'الصوت مقفول'};
+document.addEventListener('click',e=>{if(sound&&e.target.closest('#chips button,.wa,.btn:not(#enter),#mute')&&audio())tone(900,500,0,.08,.08)});
+</script></body></html>
