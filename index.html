@@ -71,10 +71,11 @@ else if(pro)c=`<rect x="14" y="13" width="48" height="48" rx="13" fill="#0004"/>
 else if(s=='XS'||s>=16)c=`<rect x="16" y="14" width="22" height="46" rx="11" fill="#0005"/>${dot(27,26)+dot(27,48)}`;
 else c=`<rect x="14" y="13" width="44" height="44" rx="12" fill="#0004"/>${s>=13?dot(27,26)+dot(45,44):dot(27,26)+dot(27,44)}`;
 return `<svg viewBox="0 0 100 200" aria-hidden="true"><rect x="4" y="3" width="92" height="194" rx="19" fill="${colors[s]}" stroke="#fff5" stroke-width="2"/>${c}</svg>`}
-// الصور الحقيقية: فولدر photos، مثلاً photos/11-pro.webp
+// الصور الحقيقية: فولدر photos، يدعم webp ثم png ثم jpg تلقائياً
 const wa=t=>'https://wa.me/201223535600?text='+encodeURIComponent(t);
-function show(sel){grid.innerHTML=['18',17,16,15,14,13,12,11,'XS'].map(String).filter(k=>!sel||k==sel).map(k=>`<h3 class="series">iPhone ${k}</h3><div class="row">${data[k].split(',').map(m=>{const n='iPhone '+m;
-return `<article class="card"><img src="photos/${m.toLowerCase().replace(/ /g,'-')}.webp" alt="${n}" onerror="this.outerHTML=draw('${k}','${m}')"><h4 dir="ltr">${n}</h4><a class="wa" target="_blank" rel="noopener" href="${wa(`السلام عليكم، هل متوفر ${n}؟`)}">اسأل على واتساب</a></article>`}).join('')}</div>`).join('')}
+function imgErr(el,k,m,base){const exts=['webp','png','jpg'];const i=Number(el.dataset.ei||0)+1;if(i<exts.length){el.dataset.ei=i;el.src=`${base}.${exts[i]}`;}else{el.outerHTML=draw(k,m);}}
+function show(sel){grid.innerHTML=['18',17,16,15,14,13,12,11,'XS'].map(String).filter(k=>!sel||k==sel).map(k=>`<h3 class="series">iPhone ${k}</h3><div class="row">${data[k].split(',').map(m=>{const n='iPhone '+m;const base='photos/'+m.toLowerCase().replace(/ /g,'-');
+return `<article class="card"><img src="${base}.webp" alt="${n}" data-ei="0" onerror="imgErr(this,'${k}','${m}','${base}')"><h4 dir="ltr">${n}</h4><a class="wa" target="_blank" rel="noopener" href="${wa(`السلام عليكم، هل متوفر ${n}؟`)}">اسأل على واتساب</a></article>`}).join('')}</div>`).join('')}
 ['',18,17,16,15,14,13,12,11,'XS'].forEach(s=>{const b=document.createElement('button');b.textContent=s?'iPhone '+s:'الكل';b.setAttribute('aria-pressed',!s);b.onclick=()=>{[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x==b));show(String(s))};chips.append(b)});
 show('');
 fan.innerHTML=[['16','16'],['18','18 Pro'],['17','Air']].map(([k,m],i)=>`<img src="photos/hero${i+1}.png" alt="" onerror="this.outerHTML=draw('${k}','${m}')">`).join('');
