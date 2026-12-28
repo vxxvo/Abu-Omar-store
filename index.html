@@ -97,7 +97,7 @@ const ext=found[base],ei=Math.max(0,['webp','png','jpg','jpeg'].indexOf(ext));
 return `<article class="card" style="--c:${colors[k]}">${ext===''?draw(k,m):`<img src="${base}.${ext||'webp'}" alt="${n}" data-ei="${ei}" loading="lazy" decoding="async" onload="found['${base}']=this.src.split('.').pop()" onerror="imgErr(this,'${k}','${m}','${base}')">`}<h4 dir="ltr">${n}</h4><a class="wa" target="_blank" rel="noopener" href="${wa(`السلام عليكم، هل متوفر ${n}؟`)}">اسأل عليه</a></article>`}).join('')}</div>`).join('')}
 ['',18,17,16,15,14,13,12,11,'XS'].forEach(s=>{const b=document.createElement('button');b.textContent=s?'iPhone '+s:'الكل';b.setAttribute('aria-pressed',!s);b.onclick=()=>{[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x==b));show(String(s))};chips.append(b)});
 show('');
-fan.innerHTML=[['16','16'],['18','18 Pro'],['17','Air']].map(([k,m],i)=>`<img src="photos/hero${i+1}.png" alt="" onerror="this.outerHTML=draw('${k}','${m}')">`).join('');
+fan.innerHTML=[['16','16','photos/hero1'],['18','18 Pro','photos/hero2'],['17','Air','photos/hero3']].map(([k,m,base])=>`<img src="${base}.webp" alt="" data-ei="0" onerror="imgErr(this,'${k}','${m}','${base}')">`).join('');
 document.querySelectorAll('[data-msg]').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
 let ac,sound=true;
 function tone(f,to,t,d,v,type='sine'){const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.setValueAtTime(f,s);o.frequency.exponentialRampToValueAtTime(to,s+d);g.gain.setValueAtTime(.001,s);g.gain.exponentialRampToValueAtTime(v,s+.02);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d)}
